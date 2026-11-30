@@ -1,0 +1,21 @@
+{
+  "name": "गायत्री शक्तिपीठ, सवाई माधोपुर",
+  "short_name": "गायत्री शक्तिपीठ",
+  "description": "गायत्री शक्तिपीठ सवाई माधोपुर कार्यकर्ता पोर्टल",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8eb",
+  "theme_color": "#d35400",
+  "icons": [
+    {
+      "src": "mashal-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "mashal-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
