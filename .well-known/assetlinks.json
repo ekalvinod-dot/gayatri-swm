@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ekalvinod_dot.twa",
+        "sha256_cert_fingerprints": ["82:6E:6A:06:B6:56:93:8A:3D:A4:24:70:53:BD:CA:54:65:12:B3:A0:B2:69:A2:1E:01:B7:7D:33:2C:7E:5E:29"]
+      }
+    }]
